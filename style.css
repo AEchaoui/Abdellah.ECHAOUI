@@ -16,6 +16,9 @@ body {
     color: #26364a;
     line-height: 1.7;
 }
+p { 
+    text-align: justify;
+ }
 
 .container {
     width: 85%;
